@@ -11,7 +11,7 @@
 
   <p>
     <a href="https://zupper.co/"><img src="https://img.shields.io/badge/Visit%20Zupper-zupper.co-138808?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Visit Zupper" /></a>
-    <a href="mailto:itadmin@zupper.com"><img src="https://img.shields.io/badge/Contact%20us-itadmin%40zupper.com-FF9933?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Zupper" /></a>
+    <a href="mailto:vincent@zupper.co"><img src="https://img.shields.io/badge/Contact%20us-vincent%40zupper.co-FF9933?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Zupper" /></a>
   </p>
 </div>
 
