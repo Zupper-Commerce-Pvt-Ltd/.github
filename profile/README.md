@@ -107,7 +107,7 @@ If you are learning and would like to connect, explore our GitHub projects and r
 ## Connect with us
 
 - 🌐 Website: [zupper.co](https://zupper.co/)
-- 📧 Email: [itadmin@zupper.com](mailto:itadmin@zupper.com)
+- 📧 Email: [vincent@zupper.co](mailto:vincent@zupper.co)
 - 📍 Location: Bengaluru, India
 
 <p align="left">
